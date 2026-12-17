@@ -83,9 +83,9 @@
       <xsl:when test="$name = ('info', 'title', 'subtitle')"><xsl:sequence select="'front'"/></xsl:when>
       <xsl:when test="$name = ('toc', 'preface', 'partintro', 'dedication', 'abstract')"><xsl:sequence select="'front'"/></xsl:when>
       <xsl:when test="$name = ('acknowledgements', 'note')">
-        <xsl:sequence select="if ($elt[following-sibling::*[1][self::dbk:appendix 
-                                                               or 
-                                                               not(following-sibling::*[self::dbk:section])]])
+        <xsl:sequence select="if ($elt[following-sibling::*[1][self::dbk:appendix] 
+                                       or 
+                                       not(following-sibling::*[self::dbk:section])])
                               then 'back' 
                               else 'front'"/>
       </xsl:when>
